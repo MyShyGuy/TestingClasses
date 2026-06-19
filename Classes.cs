@@ -26,6 +26,8 @@ namespace TestingClasses
 
     internal class Mage : Character
     {
+        // : base(...) ruft den Konstruktor der Basisklasse auf,
+        // damit geerbte Eigenschaften dort korrekt initialisiert werden.
         public Mage(string name, int health, int strength, int mana)
             : base(name, health, strength)
         {
